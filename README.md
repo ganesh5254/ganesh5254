@@ -15,7 +15,7 @@ The application is currently being tested across multiple warehouses and shows m
 ---
 
 ### 📊 Wolt Sales Dashboard  
-🔒 *Private Repository*  
+📂 [View Reposotory](https://github.com/ganesh5254/Wolt-Sales-Dashboard)
 A professional Power BI dashboard created for Wolt’s internal analytics team to evaluate product and zone-level performance.  
 While the data is confidential, this project demonstrates advanced skills in **data modeling, visualization, and KPI tracking**.  
 
